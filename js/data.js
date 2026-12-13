@@ -1,0 +1,587 @@
+/**
+ * Portfolio Data — Resume + Full GitHub Analysis (github.com/chintasankarraj)
+ */
+
+window.PORTFOLIO_DATA = {
+  profile: {
+    name: "Chinta Phani Sankara Srinivasa Raju",
+    shortName: "Chintasankarraj",
+    monogram: "CSR",
+    role: "CS Undergraduate · AI Engineering, Full-Stack & Data Systems",
+    email: "chintasankarraj@gmail.com",
+    phone: "+91 8143469015",
+    location: "Hyderabad, Telangana",
+    status: "B.Tech CSE '27 · 10 Shipped Projects · Open to Collaborations",
+    locationTimezone: "Asia/Kolkata",
+    locationLabel: "Hyderabad, IN",
+    bio: "I’m Chinta Phani Sankara Srinivasa Raju, a Computer Science undergraduate (9.03 CGPA) building zero-trust AI privacy tools, automated browser agents, RAG ingestion pipelines, and full-stack Next.js / FastAPI web apps.",
+    narrative:
+      "Pursuing my B.Tech in Computer Science and Engineering at GRIET, Hyderabad (2023–2027), I build practical, production-deployed software spanning TypeScript/React interfaces, Python/FastAPI services, Playwright automation, and ML/RAG workflows — backed by strong fundamentals in DSA, OOP, DBMS, and software engineering.",
+    metrics: [
+      { value: "9.03", label: "B.Tech CGPA" },
+      { value: "10", label: "GitHub Projects" },
+      { value: "8", label: "Live Deployments" },
+      { value: "9", label: "Certifications" },
+    ],
+  },
+
+  focusAreas: {
+    ai: {
+      badge: "AI & Privacy",
+      headline: "Zero-trust AI tools, RAG pipelines & LLM workflows.",
+      bullets: [
+        "StuntDouble: RAM-only 2-way reversible secret masking for LLMs",
+        "Aurora Ingestion: 6-connector pipeline with SQLite deduplication",
+        "ShopWise AI & UX Autopsy: Gemini + ChromaDB + Playwright agents",
+      ],
+      metric: "AI Engineering",
+    },
+    backend: {
+      badge: "Full-Stack & APIs",
+      headline: "TypeScript, Next.js, FastAPI & automated testing.",
+      bullets: [
+        "Type-safe React 19 / Next.js frontends paired with FastAPI & Express",
+        "Vitest & Pytest verification suites across pipelines and UI",
+        "Vercel & Streamlit cloud deployments with live telemetry",
+      ],
+      metric: "8 Live Apps",
+    },
+    ml: {
+      badge: "ML, Canvas & Bots",
+      headline: "Predictive analytics, Canvas 2D & browser automation.",
+      bullets: [
+        "YouTube InsightX: Scikit-learn growth prediction + Plotly charts",
+        "TabZen: Web Audio API synthesis + 60Hz Canvas 2D visualizers",
+        "Movie Ticket Bot: Playwright showtime parser & alert monitor",
+      ],
+      metric: "45+ GH Stars",
+    },
+  },
+
+  education: {
+    degree: "B.Tech in Computer Science and Engineering",
+    institution: "Gokaraju Rangaraju Institute of Engineering and Technology, Hyderabad",
+    period: "2023 – 2027",
+    cgpa: "9.03 / 10",
+  },
+
+  skillGroups: [
+    {
+      category: "Languages",
+      items: ["Java", "Python", "TypeScript", "JavaScript", "SQL", "C"],
+    },
+    {
+      category: "Frontend & Web",
+      items: ["React 19", "Next.js", "HTML5", "CSS3", "Tailwind CSS", "Canvas 2D", "PWA"],
+    },
+    {
+      category: "Backend & APIs",
+      items: ["FastAPI", "Node.js", "Express", "REST APIs", "MongoDB", "SQLite"],
+    },
+    {
+      category: "AI, ML & RAG",
+      items: ["Google Gemini", "RAG", "ChromaDB", "Embeddings", "Scikit-learn", "Pandas", "NumPy"],
+    },
+    {
+      category: "Automation & Testing",
+      items: ["Playwright", "Pytest", "Vitest", "Streamlit", "Plotly", "Chart.js"],
+    },
+    {
+      category: "Tools & Core CS",
+      items: ["Git", "GitHub", "Vercel", "DSA", "OOP", "DBMS", "OS", "Networks"],
+    },
+  ],
+
+  certifications: [
+    { name: "AWS Academy Cloud Foundations", issuer: "AWS Academy" },
+    { name: "AWS Academy Graduate – Gen AI Foundations", issuer: "AWS Academy" },
+    { name: "AWS Academy Graduate – ML for NLP", issuer: "AWS Academy" },
+    { name: "Introduction to Networks", issuer: "Cisco Academy" },
+    { name: "Introduction to Cybersecurity", issuer: "Cisco Academy" },
+    { name: "Android Developer Virtual Internship", issuer: "EduSkills" },
+    { name: "Generative AI Virtual Internship", issuer: "EduSkills" },
+    { name: "Node.js (Intermediate)", issuer: "HackerRank" },
+    { name: "Node.js (Basic)", issuer: "HackerRank" },
+  ],
+
+  projects: [
+    {
+      id: "stuntdouble",
+      title: "StuntDouble",
+      category: "Security & Automation",
+      year: "2026",
+      stars: 0,
+      isFork: false,
+      tagline:
+        "2-way zero-trust AI privacy airlock — mask real secrets locally before sending prompts to ChatGPT, Claude, or Gemini.",
+      summary:
+        "Built a 100% client-side, RAM-only web app for locked-down environments with zero extensions or persistence. Detects credentials via Shannon entropy, Luhn-validated cards, PII, and SQL/JSON identifiers, replacing them with reversible tokens and restoring AI responses locally in one click.",
+      challenge:
+        "Developers on corporate laptops cannot install browser extensions yet risk leaking API keys, database URIs, SQL table names, and PII into third-party LLMs.",
+      solution:
+        "Engineered a TypeScript multi-format detection engine with volatile RAM mappings, highlight-to-mask, instant Esc panic wipe, and a 20-case multi-domain precision/recall benchmark suite in Vitest.",
+      impact: [
+        "100% client-side RAM-only",
+        "20-case benchmark suite",
+        "2-way bijective restore",
+      ],
+      stack: ["TypeScript", "React 19", "Vite", "Tailwind CSS", "Vitest", "Motion"],
+      liveUrl: "https://stuntdouble-beryl.vercel.app",
+      repoUrl: "https://github.com/chintasankarraj/stuntdouble",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <defs>
+            <linearGradient id="stuntGrad" x1="0" y1="0" x2="480" y2="280" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.22"/>
+              <stop offset="100%" stop-color="var(--accent-2)" stop-opacity="0.06"/>
+            </linearGradient>
+          </defs>
+          <rect width="480" height="280" rx="14" fill="url(#stuntGrad)"/>
+          <rect x="34" y="40" width="174" height="200" rx="12" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
+          <text x="50" y="66" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">LOCAL PROMPT</text>
+          <rect x="50" y="82" width="142" height="24" rx="6" fill="rgba(251, 138, 112, 0.16)" stroke="#fb8a70"/>
+          <text x="60" y="98" fill="#fb8a70" font-family="JetBrains Mono, monospace" font-size="10">sk-live-94f...a21</text>
+          <rect x="50" y="118" width="142" height="24" rx="6" fill="rgba(var(--accent-rgb), 0.14)" stroke="var(--accent)"/>
+          <text x="60" y="134" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">postgres://prod</text>
+          <rect x="50" y="154" width="142" height="24" rx="6" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="60" y="170" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" opacity="0.75">SELECT * FROM users</text>
+          <text x="50" y="218" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9" opacity="0.55">ESC = RAM Panic Wipe</text>
+
+          <path d="M214 140 L266 140" stroke="var(--accent-2)" stroke-width="2.4" stroke-dasharray="4 4"/>
+          <circle cx="240" cy="140" r="17" fill="var(--surface-elevated)" stroke="var(--accent-2)" stroke-width="1.6"/>
+          <path d="M240 131 L248 135 V141 C248 146 244 149 240 151 C236 149 232 146 232 141 V135 Z" stroke="var(--accent-2)" stroke-width="1.5"/>
+
+          <rect x="272" y="40" width="174" height="200" rx="12" fill="var(--surface-elevated)" stroke="var(--accent-2)" stroke-width="1.4"/>
+          <text x="288" y="66" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="10">SAFE LLM PAYLOAD</text>
+          <rect x="288" y="82" width="142" height="24" rx="6" fill="var(--surface-2)" stroke="var(--accent-2)"/>
+          <text x="298" y="98" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="10">[API_KEY_1]</text>
+          <rect x="288" y="118" width="142" height="24" rx="6" fill="var(--surface-2)" stroke="var(--accent-2)"/>
+          <text x="298" y="134" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="10">[DB_URI_1]</text>
+          <rect x="288" y="154" width="142" height="24" rx="6" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="298" y="170" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" opacity="0.85">FROM [TABLE_1]</text>
+          <text x="288" y="218" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="9">1-Click Local Restore</text>
+        </svg>
+      `,
+    },
+    {
+      id: "ux-autopsy",
+      title: "UX Autopsy",
+      category: "AI & Data",
+      year: "2026",
+      stars: 1,
+      isFork: false,
+      tagline:
+        "AI-powered UX testing agent driving real Chromium browsers to diagnose friction with screenshot evidence.",
+      summary:
+        "Built a FastAPI + React + Playwright platform where synthetic personas (Budget Shopper, Impatient User, Confused Beginner, Power User, Mobile User) attempt plain-English tasks in a real browser, producing deterministic UX scores and evidence-backed root-cause autopsies.",
+      challenge:
+        "Manual usability testing is slow and LLMs left unchecked hallucinate UX verdicts without hard evidence from real browser interactions.",
+      solution:
+        "Restricted the agent to whitelisted element-ID actions in headless Chromium, captured step-by-step screenshots and native dialogs, computed deterministic UX scores, and separated observed facts from root-cause inferences.",
+      impact: [
+        "Real Playwright Chromium",
+        "Deterministic UX scoring",
+        "Gemini + Mock Demo mode",
+      ],
+      stack: ["Python", "FastAPI", "React", "Playwright", "Google Gemini"],
+      liveUrl: "",
+      repoUrl: "https://github.com/chintasankarraj/ux-autopsy",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
+          <rect x="32" y="32" width="416" height="216" rx="12" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
+          <circle cx="54" cy="52" r="4" fill="#fb8a70"/><circle cx="68" cy="52" r="4" fill="var(--accent)"/><circle cx="82" cy="52" r="4" fill="var(--accent-2)"/>
+          <text x="108" y="56" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" opacity="0.6">chromium://session-autopsy</text>
+          <line x1="32" y1="68" x2="448" y2="68" stroke="var(--border)"/>
+
+          <rect x="52" y="86" width="166" height="142" rx="10" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="68" y="110" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">FRICTION TIMELINE</text>
+          <circle cx="72" cy="134" r="4" fill="var(--accent-2)"/><rect x="86" y="130" width="112" height="7" rx="3.5" fill="currentColor" opacity="0.7"/>
+          <circle cx="72" cy="160" r="4" fill="#fb8a70"/><rect x="86" y="156" width="96" height="7" rx="3.5" fill="#fb8a70" opacity="0.8"/>
+          <circle cx="72" cy="186" r="4" fill="var(--accent)"/><rect x="86" y="182" width="118" height="7" rx="3.5" fill="currentColor" opacity="0.5"/>
+          <text x="68" y="214" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="9">Screenshot + Dialog Log</text>
+
+          <rect x="234" y="86" width="194" height="142" rx="10" fill="var(--surface-2)" stroke="var(--accent)" stroke-width="1.2"/>
+          <text x="252" y="112" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13">UX Score: 78 / 100</text>
+          <rect x="252" y="128" width="156" height="10" rx="5" fill="var(--surface-elevated)"/>
+          <rect x="252" y="128" width="122" height="10" rx="5" fill="var(--accent-2)"/>
+          <text x="252" y="160" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">Persona: Impatient User</text>
+          <rect x="252" y="174" width="156" height="36" rx="7" fill="rgba(var(--accent-rgb), 0.12)" stroke="var(--accent)"/>
+          <text x="330" y="196" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="8.5">2x Backtrack · Dead-End</text>
+        </svg>
+      `,
+    },
+    {
+      id: "shopwise-ai",
+      title: "ShopWise AI",
+      category: "Web & Full-Stack",
+      year: "2026",
+      stars: 0,
+      isFork: false,
+      tagline:
+        "AI-assisted buying decision tool for Amazon smartphones & laptops with rule-based scoring, Gemini insights & ChromaDB RAG.",
+      summary:
+        "Paste an Amazon smartphone or laptop URL to extract real specs and customer reviews, compute a deterministic 0–100 recommendation score (BUY / CONSIDER / AVOID), query grounded reviews via ChromaDB RAG, and inspect verified alternatives.",
+      challenge:
+        "Online product pages hide trade-offs inside marketing copy and thousands of noisy reviews, making confident comparisons slow.",
+      solution:
+        "Built a Next.js 16 + TypeScript + Tailwind v4 frontend powered by a FastAPI backend combining deterministic spec scoring, ChromaDB vector retrieval, and Google Gemini synthesis.",
+      impact: [
+        "Next.js 16 + FastAPI",
+        "ChromaDB RAG + Gemini",
+        "Live on Vercel",
+      ],
+      stack: ["Next.js", "TypeScript", "FastAPI", "Python", "Google Gemini", "ChromaDB"],
+      liveUrl: "https://shop-wise-ai-cyan.vercel.app",
+      repoUrl: "https://github.com/chintasankarraj/ShopWise-AI",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
+          <rect x="34" y="34" width="194" height="212" rx="12" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.4"/>
+          <rect x="52" y="54" width="92" height="10" rx="5" fill="var(--accent)"/>
+          <rect x="52" y="76" width="154" height="8" rx="4" fill="currentColor" opacity="0.28"/>
+          <rect x="52" y="96" width="158" height="44" rx="8" fill="var(--surface-2)" stroke="var(--border-strong)"/>
+          <rect x="64" y="109" width="76" height="6" rx="3" fill="currentColor" opacity="0.8"/>
+          <rect x="64" y="122" width="120" height="6" rx="3" fill="var(--accent-2)" opacity="0.75"/>
+          <rect x="52" y="152" width="158" height="36" rx="8" fill="rgba(var(--accent-rgb), 0.14)" stroke="var(--accent)"/>
+          <text x="131" y="174" text-anchor="middle" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="11">BUY · Score 94/100</text>
+          <rect x="52" y="202" width="104" height="24" rx="12" fill="var(--accent)" opacity="0.9"/>
+
+          <rect x="248" y="34" width="198" height="212" rx="12" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
+          <rect x="266" y="54" width="110" height="10" rx="5" fill="var(--accent-2)"/>
+          <rect x="266" y="78" width="162" height="66" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="280" y="103" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" opacity="0.85">Gemini + ChromaDB RAG</text>
+          <rect x="280" y="114" width="130" height="6" rx="3" fill="currentColor" opacity="0.45"/>
+          <rect x="280" y="126" width="96" height="6" rx="3" fill="currentColor" opacity="0.3"/>
+          <rect x="266" y="158" width="162" height="12" rx="6" fill="var(--surface-2)"/>
+          <rect x="266" y="158" width="134" height="12" rx="6" fill="var(--accent-2)" opacity="0.8"/>
+          <rect x="266" y="182" width="162" height="12" rx="6" fill="var(--surface-2)"/>
+          <rect x="266" y="182" width="112" height="12" rx="6" fill="var(--accent)" opacity="0.8"/>
+          <rect x="266" y="206" width="162" height="12" rx="6" fill="var(--surface-2)"/>
+          <rect x="266" y="206" width="146" height="12" rx="6" fill="currentColor" opacity="0.55"/>
+        </svg>
+      `,
+    },
+    {
+      id: "aurora-ingestion",
+      title: "Aurora Ingestion Pipeline",
+      category: "AI & Data",
+      year: "2026",
+      stars: 0,
+      isFork: false,
+      tagline:
+        "Standalone Python external data ingestion pipeline feeding multi-source content into Aurora's Obsidian & ChromaDB brain.",
+      summary:
+        "Bridges Email, Web pages, PDFs, YouTube, RSS, and Google Drive into structured YAML-frontmatter Markdown notes, managing attachments and preventing duplicate ingestions via SQLite content-hash tracking for downstream ChromaDB indexing.",
+      challenge:
+        "Knowledge vaults quickly accumulate duplicates and inconsistent formatting when ingesting from diverse web and document channels.",
+      solution:
+        "Architected a BaseSource connector framework with SQLite deduplication (`UNCHANGED / NEW / CHANGED`), Markdown conversion utilities, CLI orchestration, and Pytest connector tests.",
+      impact: [
+        "6 source connectors",
+        "SQLite hash dedup",
+        "ChromaDB-ready output",
+      ],
+      stack: ["Python", "SQLite", "ChromaDB", "REST APIs", "Pytest"],
+      liveUrl: "",
+      repoUrl: "https://github.com/chintasankarraj/aurora-ingestion",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <defs>
+            <linearGradient id="auroraGrad" x1="0" y1="0" x2="480" y2="280" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.2"/>
+              <stop offset="100%" stop-color="var(--accent-2)" stop-opacity="0.06"/>
+            </linearGradient>
+          </defs>
+          <rect width="480" height="280" rx="14" fill="url(#auroraGrad)"/>
+          <g opacity="0.22" stroke="currentColor" stroke-width="0.75">
+            <path d="M0 70H480M0 140H480M0 210H480M120 0V280M240 0V280M360 0V280"/>
+          </g>
+          <path d="M126 64 C180 64, 172 140, 224 140" stroke="var(--accent)" stroke-width="2"/>
+          <path d="M126 140 L224 140" stroke="var(--accent-2)" stroke-width="2.2"/>
+          <path d="M126 216 C180 216, 172 140, 224 140" stroke="var(--accent)" stroke-width="2" opacity="0.8"/>
+          <path d="M312 140 L356 140" stroke="var(--accent-2)" stroke-width="2.4" stroke-dasharray="5 4"/>
+
+          <rect x="34" y="42" width="92" height="44" rx="9" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
+          <text x="80" y="68" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="11">PDF / Web</text>
+
+          <rect x="34" y="118" width="92" height="44" rx="9" fill="var(--surface-elevated)" stroke="var(--accent-2)" stroke-width="1.3"/>
+          <text x="80" y="144" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="11">RSS / YT</text>
+
+          <rect x="34" y="194" width="92" height="44" rx="9" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
+          <text x="80" y="220" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="11">Mail / Drive</text>
+
+          <rect x="206" y="106" width="110" height="68" rx="12" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.6"/>
+          <circle cx="224" cy="126" r="5" fill="var(--accent)"/>
+          <text x="261" y="144" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="12">Aurora CLI</text>
+          <text x="261" y="160" text-anchor="middle" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">Deduplicate</text>
+
+          <rect x="354" y="106" width="96" height="68" rx="12" fill="var(--surface-elevated)" stroke="var(--accent-2)" stroke-width="1.5"/>
+          <text x="402" y="136" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="12">Obsidian</text>
+          <text x="402" y="154" text-anchor="middle" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="10">+ ChromaDB</text>
+        </svg>
+      `,
+    },
+    {
+      id: "tabzen",
+      title: "TabZen",
+      category: "Web & Full-Stack",
+      year: "2026",
+      stars: 0,
+      isFork: false,
+      tagline:
+        "Zero-dependency PWA mindful focus companion with Web Audio synthesis, 60Hz Canvas visualizers & 85/85 passing tests.",
+      summary:
+        "Combines procedural mathematical sound synthesis (Tibetan singing bowls, ocean surf, alpha binaural beats, 8D spatial audio), adaptive 60Hz Canvas 2D sacred mandala & organic orb visualizers, Pomodoro deep-work sprints, and local analytics.",
+      challenge:
+        "Most focus apps rely on heavy streaming audio files and frameworks, draining battery and failing offline.",
+      solution:
+        "Built an installable Vanilla JS PWA synthesizing all ambient soundscapes procedurally via Web Audio API and rendering adaptive Canvas 2D geometry with idle throttling and 85 automated tests.",
+      impact: [
+        "85/85 tests passing",
+        "Web Audio + Canvas 2D",
+        "Installable offline PWA",
+      ],
+      stack: ["JavaScript", "Canvas 2D", "Web Audio API", "PWA", "HTML5 / CSS3"],
+      liveUrl: "https://tabzen-brown.vercel.app",
+      repoUrl: "https://github.com/chintasankarraj/tabzen",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
+          <circle cx="240" cy="140" r="88" stroke="var(--accent-2)" stroke-width="1.4" stroke-dasharray="5 5" opacity="0.65"/>
+          <circle cx="240" cy="140" r="62" stroke="var(--accent)" stroke-width="1.8" opacity="0.8"/>
+          <circle cx="240" cy="140" r="36" fill="rgba(var(--accent-rgb), 0.18)" stroke="var(--accent)" stroke-width="1.5"/>
+          <circle cx="240" cy="140" r="10" fill="var(--accent-2)"/>
+          <path d="M52 222 Q90 198 128 222 T204 222 T280 222 T356 222 T428 222" stroke="var(--accent-2)" stroke-width="1.6" opacity="0.6"/>
+          <text x="240" y="34" text-anchor="middle" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">4-7-8 BREATH · ALPHA BINAURAL · 25:00 FOCUS</text>
+        </svg>
+      `,
+    },
+    {
+      id: "youtube-insightx",
+      title: "YouTube InsightX",
+      category: "AI & Data",
+      year: "2026",
+      stars: 13,
+      isFork: false,
+      tagline:
+        "Real-time YouTube trending analytics & ML growth prediction dashboard (13★) powered by Scikit-learn & Streamlit.",
+      summary:
+        "Fetches live regional trending videos via YouTube Data API v3, computes engagement, view-velocity, and trending-score features in Pandas & NumPy, and predicts video growth potential using a trained Random Forest model with interactive Plotly visualizations.",
+      challenge:
+        "Snapshot view counts hide momentum — creators and analysts need velocity signals to spot breakout videos early.",
+      solution:
+        "Engineered time-normalized velocity features, trained a Scikit-learn Random Forest regressor/classifier with persisted scalers, and deployed an interactive Streamlit + Plotly cockpit.",
+      impact: [
+        "13 GitHub Stars",
+        "Scikit-learn ML model",
+        "Live Streamlit app",
+      ],
+      stack: ["Python", "Streamlit", "Scikit-learn", "Plotly", "Pandas", "YouTube API v3"],
+      liveUrl: "https://yta-insightx-chintasankarraj.streamlit.app/",
+      repoUrl: "https://github.com/chintasankarraj/YouTube-InsightX",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
+          <rect x="30" y="30" width="420" height="220" rx="12" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.2"/>
+          <rect x="52" y="50" width="120" height="38" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="66" y="73" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="11">Velocity +4.2x</text>
+          <rect x="184" y="50" width="126" height="38" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="198" y="73" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="11">Trend Score 89</text>
+          <rect x="322" y="50" width="106" height="38" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="336" y="73" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="11">RF Forecast</text>
+
+          <path d="M56 210 L114 196 L168 202 L222 152 L278 164 L334 118 L394 98 L424 84" stroke="var(--accent-2)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M56 210 L114 196 L168 202 L222 152 L278 164 L334 118 L394 98 L424 84 L424 226 L56 226 Z" fill="var(--accent-2)" opacity="0.12"/>
+          <circle cx="334" cy="118" r="5" fill="var(--accent)" stroke="var(--surface-elevated)" stroke-width="2.5"/>
+          <circle cx="424" cy="84" r="5" fill="var(--accent-2)" stroke="var(--surface-elevated)" stroke-width="2.5"/>
+        </svg>
+      `,
+    },
+    {
+      id: "movie-ticket-bot",
+      title: "Movie Ticket Bot",
+      category: "Security & Automation",
+      year: "2026",
+      stars: 0,
+      isFork: false,
+      tagline:
+        "Automated Playwright showtime monitor with cloud state persistence, resilience tests & a React/Recharts dashboard.",
+      summary:
+        "Continuously monitors theatre booking pages for newly opened midnight/premiere showtimes, deduplicates seen shows in cloud JSON state, triggers instant alerts, and surfaces monitoring telemetry in a React + TypeScript + Recharts frontend.",
+      challenge:
+        "High-demand movie premiere bookings sell out within minutes and dynamic booking DOMs break brittle HTML scrapers.",
+      solution:
+        "Built a Playwright-based monitor and structured showtime parser backed by automated resilience, persistence, and security test suites plus a live Vercel dashboard.",
+      impact: [
+        "Playwright automation",
+        "4 test suites included",
+        "React + Recharts UI",
+      ],
+      stack: ["Python", "Playwright", "TypeScript", "React", "Recharts", "Vite"],
+      liveUrl: "https://movie-ticket-bot-six.vercel.app",
+      repoUrl: "https://github.com/chintasankarraj/movie-ticket-bot",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
+          <rect x="44" y="48" width="392" height="184" rx="14" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.4"/>
+          <circle cx="44" cy="140" r="16" fill="var(--surface-2)" stroke="var(--accent)" stroke-width="1.4"/>
+          <circle cx="436" cy="140" r="16" fill="var(--surface-2)" stroke="var(--accent)" stroke-width="1.4"/>
+          <line x1="158" y1="62" x2="158" y2="218" stroke="var(--border-strong)" stroke-dasharray="5 5"/>
+          <text x="100" y="132" text-anchor="middle" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="11">IMAX 2D</text>
+          <text x="100" y="152" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16">00:15</text>
+          <text x="190" y="92" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="10">STATUS: NEW SHOW DETECTED</text>
+          <rect x="190" y="108" width="214" height="34" rx="8" fill="var(--surface-2)" stroke="var(--accent-2)"/>
+          <text x="206" y="129" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="11">Alert Dispatched · 0.4s</text>
+          <rect x="190" y="158" width="102" height="44" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="204" y="184" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">Cloud Sync</text>
+          <rect x="302" y="158" width="102" height="44" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="316" y="184" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10">Pytest OK</text>
+        </svg>
+      `,
+    },
+    {
+      id: "skycast-weather-dashboard",
+      title: "SkyCast Weather Dashboard",
+      category: "Web & Full-Stack",
+      year: "2025",
+      stars: 12,
+      isFork: false,
+      tagline:
+        "Modern weather dashboard (12★) with real-time OpenWeather data, AQI, 5-day forecasts, Chart.js trends & geolocation.",
+      summary:
+        "A responsive vanilla JavaScript weather cockpit delivering live meteorological conditions, Air Quality Index (AQI), hourly and 5-day outlooks, interactive Chart.js temperature graphs, animated weather states, and browser geolocation.",
+      challenge:
+        "Combining AQI, hourly curves, and 5-day forecasts into a fast, zero-framework interface across mobile and desktop viewports.",
+      solution:
+        "Designed modular JavaScript API polling with OpenWeather, dynamic Chart.js trend lines, and CSS animations deployed on Vercel.",
+      impact: [
+        "12 GitHub Stars",
+        "Real-time AQI + 5-day",
+        "Live on Vercel",
+      ],
+      stack: ["JavaScript", "HTML5", "CSS3", "Chart.js", "OpenWeather API"],
+      liveUrl: "https://skycast-swart-six.vercel.app",
+      repoUrl: "https://github.com/chintasankarraj/SkyCast-Weather-Dashboard",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
+          <circle cx="146" cy="112" r="44" fill="var(--accent)" opacity="0.24"/>
+          <circle cx="146" cy="112" r="24" fill="var(--accent)"/>
+          <rect x="92" y="122" width="132" height="46" rx="23" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.4"/>
+          <text x="275" y="114" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="42">29°C</text>
+          <text x="275" y="140" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="12">AQI 34 · Good · Live</text>
+          <path d="M52 224 C120 198, 178 232, 244 202 C310 172, 368 210, 428 186" stroke="var(--accent-2)" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="244" cy="202" r="4.5" fill="var(--accent)"/>
+          <circle cx="428" cy="186" r="4.5" fill="var(--accent-2)"/>
+        </svg>
+      `,
+    },
+    {
+      id: "bot-trip",
+      title: "BOT-TRIP",
+      category: "Web & Full-Stack",
+      year: "2026",
+      stars: 8,
+      isFork: true,
+      tagline:
+        "Invite-only trip memory vault (8★) built with React, Express, MongoDB & private Google Drive media streaming.",
+      summary:
+        "A private travel memory archive supporting invite-code registration, JWT auth, original-quality photo/video uploads to Google Drive, range-aware video streaming, automatic thumbnail generation, masonry galleries, and social likes/comments.",
+      challenge:
+        "Sharing original-resolution travel videos and photos privately among friends without hitting expensive cloud storage limits.",
+      solution:
+        "Integrated Google Drive API folder automation behind Express JWT middleware with short-lived media tokens, range-aware video streaming, and a responsive React masonry UI.",
+      impact: [
+        "8 GitHub Stars",
+        "Range-aware video stream",
+        "Live on Vercel",
+      ],
+      stack: ["React", "Node.js", "Express", "MongoDB", "Google Drive API", "JWT"],
+      liveUrl: "https://bot-trip-frontend.vercel.app/",
+      repoUrl: "https://github.com/chintasankarraj/BOT-TRIP",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
+          <rect x="36" y="34" width="124" height="104" rx="10" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.3"/>
+          <rect x="36" y="150" width="124" height="96" rx="10" fill="var(--surface-elevated)" stroke="var(--border-strong)"/>
+          <rect x="176" y="34" width="132" height="132" rx="10" fill="var(--surface-elevated)" stroke="var(--accent-2)" stroke-width="1.3"/>
+          <circle cx="242" cy="100" r="20" fill="rgba(110, 231, 249, 0.16)" stroke="var(--accent-2)"/>
+          <polygon points="237,92 237,108 251,100" fill="var(--accent-2)"/>
+          <rect x="176" y="178" width="132" height="68" rx="10" fill="var(--surface-elevated)" stroke="var(--border-strong)"/>
+          <rect x="324" y="34" width="120" height="212" rx="10" fill="var(--surface-elevated)" stroke="var(--border-strong)"/>
+          <text x="342" y="64" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">TRIP VAULT</text>
+          <rect x="342" y="80" width="84" height="8" rx="4" fill="currentColor" opacity="0.65"/>
+          <rect x="342" y="98" width="64" height="8" rx="4" fill="currentColor" opacity="0.35"/>
+          <rect x="342" y="196" width="84" height="26" rx="13" fill="var(--accent)" opacity="0.85"/>
+        </svg>
+      `,
+    },
+    {
+      id: "rtrp-project",
+      title: "RTRP Price Comparison",
+      category: "Web & Full-Stack",
+      year: "2025",
+      stars: 13,
+      isFork: true,
+      tagline:
+        "E-commerce price comparison web application (13★) built as part of the Real-Time Research Project.",
+      summary:
+        "A collaborative full-stack price comparison storefront deployed on Vercel allowing users to browse products and compare e-commerce pricing across listings.",
+      challenge:
+        "Helping shoppers quickly compare identical electronics and consumer listings without jumping across multiple tabs.",
+      solution:
+        "Built a Node.js-backed e-commerce comparison interface with unified product cards and live deployment on Vercel.",
+      impact: [
+        "13 GitHub Stars",
+        "Live on Vercel",
+        "Team RTRP Build",
+      ],
+      stack: ["JavaScript", "Node.js", "HTML5", "CSS3", "Vercel"],
+      liveUrl: "https://rtrp-project.vercel.app",
+      repoUrl: "https://github.com/chintasankarraj/RTRP-project",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
+          <rect x="44" y="48" width="182" height="184" rx="12" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
+          <text x="64" y="80" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="11" opacity="0.7">STORE A</text>
+          <text x="64" y="122" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="26">$429</text>
+          <rect x="64" y="148" width="140" height="8" rx="4" fill="currentColor" opacity="0.25"/>
+          <rect x="64" y="166" width="110" height="8" rx="4" fill="currentColor" opacity="0.18"/>
+
+          <rect x="254" y="48" width="182" height="184" rx="12" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.6"/>
+          <text x="274" y="80" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="11">BEST MATCH</text>
+          <text x="274" y="122" fill="var(--accent)" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="26">$389</text>
+          <rect x="274" y="148" width="140" height="8" rx="4" fill="var(--accent-2)" opacity="0.55"/>
+          <rect x="274" y="184" width="112" height="26" rx="13" fill="var(--accent)"/>
+        </svg>
+      `,
+    },
+  ],
+
+  experience: [
+    {
+      period: "Apr 2025 — Present",
+      role: "Event Manager",
+      company: "FSW GRIET",
+      location: "Hyderabad, India",
+      summary:
+        "Coordinated technical workshops and institutional events involving 100+ participants, overseeing end-to-end logistics, speaker coordination, and technical operations.",
+      highlights: ["100+ Participants", "Technical Workshops", "Operations"],
+    },
+    {
+      period: "Oct 2023 — Present",
+      role: "Member, Cloud & AI",
+      company: "SDC SB GRIET",
+      location: "Hyderabad, India",
+      summary:
+        "Participated in hands-on learning across AWS Cloud, networking, virtualization, and Generative AI, with practical exposure to Google Cloud and Vertex AI.",
+      highlights: ["AWS Cloud", "Generative AI", "Google Cloud & Vertex AI"],
+    },
+  ],
+
+  socials: [
+    { label: "GitHub", url: "https://github.com/chintasankarraj" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/chintasankarraj/" },
+  ],
+};
