@@ -11,15 +11,15 @@ window.PORTFOLIO_DATA = {
     email: "chintasankarraj@gmail.com",
     phone: "+91 8143469015",
     location: "Hyderabad, Telangana",
-    status: "B.Tech CSE '27 · 10 Shipped Projects · Open to Collaborations",
+    status: "B.Tech CSE '27 · 11 Shipped Projects · Open to Collaborations",
     locationTimezone: "Asia/Kolkata",
     locationLabel: "Hyderabad, IN",
-    bio: "I’m Chinta Phani Sankara Srinivasa Raju, a Computer Science undergraduate (9.03 CGPA) building zero-trust AI privacy tools, automated browser agents, RAG ingestion pipelines, and full-stack Next.js / FastAPI web apps.",
+    bio: "I’m Chinta Phani Sankara Srinivasa Raju, a Computer Science undergraduate (9.03 CGPA) building real-time AI wealth & RAG platforms, zero-trust AI privacy tools, automated browser agents, and full-stack Next.js / FastAPI web apps.",
     narrative:
-      "Pursuing my B.Tech in Computer Science and Engineering at GRIET, Hyderabad (2023–2027), I build practical, production-deployed software spanning TypeScript/React interfaces, Python/FastAPI services, Playwright automation, and ML/RAG workflows — backed by strong fundamentals in DSA, OOP, DBMS, and software engineering.",
+      "Pursuing my B.Tech in Computer Science and Engineering at GRIET, Hyderabad (2023–2027), I build practical, production-deployed software spanning TypeScript/Next.js interfaces, Python/FastAPI services, PostgreSQL/ChromaDB data pipelines, Playwright automation, and ML/RAG workflows — backed by strong fundamentals in DSA, OOP, DBMS, and software engineering.",
     metrics: [
       { value: "9.03", label: "B.Tech CGPA" },
-      { value: "10", label: "GitHub Projects" },
+      { value: "11", label: "GitHub Projects" },
       { value: "8", label: "Live Deployments" },
       { value: "9", label: "Certifications" },
     ],
@@ -27,34 +27,34 @@ window.PORTFOLIO_DATA = {
 
   focusAreas: {
     ai: {
-      badge: "AI & Privacy",
-      headline: "Zero-trust AI tools, RAG pipelines & LLM workflows.",
+      badge: "AI, RAG & FinTech",
+      headline: "Grounded AI copilots, RAG pipelines & zero-trust privacy.",
       bullets: [
+        "FinMatch AI v3.0: BM25F + TF-IDF search, pypdf & Gemini 3.5 Flash",
         "StuntDouble: RAM-only 2-way reversible secret masking for LLMs",
-        "Aurora Ingestion: 6-connector pipeline with SQLite deduplication",
-        "ShopWise AI & UX Autopsy: Gemini + ChromaDB + Playwright agents",
+        "ShopWise AI & Aurora: ChromaDB RAG + multi-source ingestion",
       ],
       metric: "AI Engineering",
     },
     backend: {
       badge: "Full-Stack & APIs",
-      headline: "TypeScript, Next.js, FastAPI & automated testing.",
+      headline: "Next.js 16, TypeScript, FastAPI & PostgreSQL / SQLite.",
       bullets: [
-        "Type-safe React 19 / Next.js frontends paired with FastAPI & Express",
-        "Vitest & Pytest verification suites across pipelines and UI",
-        "Vercel & Streamlit cloud deployments with live telemetry",
+        "Next.js 16 & React 19 UIs paired with FastAPI, Express & Docker",
+        "PostgreSQL (Neon/Supabase) & SQLite dual-database persistence",
+        "Vitest, Pytest & unittest suites across pipelines and endpoints",
       ],
       metric: "8 Live Apps",
     },
     ml: {
-      badge: "ML, Canvas & Bots",
-      headline: "Predictive analytics, Canvas 2D & browser automation.",
+      badge: "ML, Audio & Bots",
+      headline: "Client/TS ML inference, Web Audio & browser automation.",
       bullets: [
-        "YouTube InsightX: Scikit-learn growth prediction + Plotly charts",
-        "TabZen: Web Audio API synthesis + 60Hz Canvas 2D visualizers",
-        "Movie Ticket Bot: Playwright showtime parser & alert monitor",
+        "YouTube InsightX v2.0: 200-tree Random Forest exported to TypeScript",
+        "SkyCast & TabZen: Web Audio soundscapes + Canvas 2D radar/visuals",
+        "UX Autopsy & Ticket Bot: Playwright Chromium agents & parsers",
       ],
-      metric: "45+ GH Stars",
+      metric: "46+ GH Stars",
     },
   },
 
@@ -72,19 +72,19 @@ window.PORTFOLIO_DATA = {
     },
     {
       category: "Frontend & Web",
-      items: ["React 19", "Next.js", "HTML5", "CSS3", "Tailwind CSS", "Canvas 2D", "PWA"],
+      items: ["Next.js 16", "React 19", "HTML5", "CSS3", "Tailwind CSS", "Canvas 2D", "PWA"],
     },
     {
-      category: "Backend & APIs",
-      items: ["FastAPI", "Node.js", "Express", "REST APIs", "MongoDB", "SQLite"],
+      category: "Backend & Data",
+      items: ["FastAPI", "Node.js", "Express", "PostgreSQL", "MongoDB", "SQLite", "Docker"],
     },
     {
       category: "AI, ML & RAG",
-      items: ["Google Gemini", "RAG", "ChromaDB", "Embeddings", "Scikit-learn", "Pandas", "NumPy"],
+      items: ["Google Gemini", "RAG", "ChromaDB", "BM25F / TF-IDF", "Scikit-learn", "Pandas", "pypdf"],
     },
     {
-      category: "Automation & Testing",
-      items: ["Playwright", "Pytest", "Vitest", "Streamlit", "Plotly", "Chart.js"],
+      category: "Automation & Viz",
+      items: ["Playwright", "Pytest", "Vitest", "Recharts", "Plotly", "Chart.js", "Web Audio API"],
     },
     {
       category: "Tools & Core CS",
@@ -105,6 +105,62 @@ window.PORTFOLIO_DATA = {
   ],
 
   projects: [
+    {
+      id: "finmatch-ai",
+      title: "FinMatch AI v3.0",
+      category: "AI & Data",
+      year: "2026",
+      stars: 0,
+      isFork: false,
+      tagline:
+        "Real-time wealth discovery, 1Y/3Y/5Y historical backtesting, Step-Up SIP planner & grounded Gemini RAG copilot.",
+      summary:
+        "Full-stack financial intelligence platform syncing live AMFI India mutual funds (53+ schemes), Yahoo Finance ETFs/stocks, and USD/INR FX. Combines hybrid BM25F + TF-IDF semantic search, 1Y/3Y/5Y Sharpe/Alpha/Beta/Drawdown backtesting, correlation heatmaps, pypdf factsheet parsing, PostgreSQL/SQLite persistence, Telegram alerts, and a grounded Gemini 3.5 Flash Lite copilot.",
+      challenge:
+        "Retail investors juggle fragmented NAV feeds, unverified return claims, and disconnected spreadsheets for goal planning, overlap checks, and tax estimates.",
+      solution:
+        "Engineered a FastAPI + PostgreSQL/SQLite engine with sub-5ms BM25F + TF-IDF search, strict non-guarantee guardrails, live AMFI/Yahoo sync, Step-Up SIP & FY 2024–25 India capital gains modeling, and an offline RAG fallback.",
+      impact: [
+        "AMFI + Yahoo Finance live sync",
+        "1Y/3Y/5Y Sharpe & Drawdown",
+        "PostgreSQL + SQLite + pypdf",
+      ],
+      stack: ["Python", "FastAPI", "PostgreSQL", "SQLite", "Gemini 3.5 Flash", "BM25F / RAG", "pypdf"],
+      liveUrl: "",
+      repoUrl: "https://github.com/chintasankarraj/finmatch-ai",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <defs>
+            <linearGradient id="finGrad" x1="0" y1="0" x2="480" y2="280" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.22"/>
+              <stop offset="100%" stop-color="var(--accent-2)" stop-opacity="0.06"/>
+            </linearGradient>
+          </defs>
+          <rect width="480" height="280" rx="14" fill="url(#finGrad)"/>
+          <rect x="30" y="30" width="420" height="220" rx="12" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
+          <text x="50" y="56" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">FINMATCH v3.0 · AMFI + YAHOO LIVE</text>
+          <text x="330" y="56" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="10">₹ INR ↔ $ USD</text>
+          <line x1="30" y1="70" x2="450" y2="70" stroke="var(--border)"/>
+
+          <rect x="50" y="86" width="120" height="44" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="64" y="104" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9" opacity="0.65">5Y CAGR</text>
+          <text x="64" y="122" fill="var(--accent-2)" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="15">+18.4%</text>
+
+          <rect x="180" y="86" width="120" height="44" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="194" y="104" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9" opacity="0.65">SHARPE RATIO</text>
+          <text x="194" y="122" fill="var(--accent)" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="15">1.42</text>
+
+          <rect x="310" y="86" width="120" height="44" rx="8" fill="var(--surface-2)" stroke="var(--accent)" stroke-width="1.1"/>
+          <text x="324" y="104" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="9">FIT SCORE</text>
+          <text x="324" y="122" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="15">92 / 100</text>
+
+          <path d="M54 216 L114 202 L170 206 L228 172 L286 178 L348 148 L426 128" stroke="var(--accent-2)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M54 216 L114 202 L170 206 L228 172 L286 178 L348 148 L426 128 L426 232 L54 232 Z" fill="var(--accent-2)" opacity="0.12"/>
+          <path d="M54 222 L114 214 L170 218 L228 196 L286 198 L348 180 L426 168" stroke="var(--accent)" stroke-width="1.8" stroke-dasharray="4 4"/>
+          <circle cx="426" cy="128" r="5" fill="var(--accent-2)" stroke="var(--surface-elevated)" stroke-width="2"/>
+        </svg>
+      `,
+    },
     {
       id: "stuntdouble",
       title: "StuntDouble",
@@ -164,26 +220,118 @@ window.PORTFOLIO_DATA = {
       `,
     },
     {
+      id: "youtube-insightx",
+      title: "YouTube InsightX v2.0",
+      category: "AI & Data",
+      year: "2026",
+      stars: 13,
+      isFork: false,
+      tagline:
+        "Vercel-native Next.js 16 YouTube trending intelligence (13★) with pure-TypeScript 200-tree Random Forest ML & Gemini 3.5 Flash insights.",
+      summary:
+        "Rebuilt from a Streamlit prototype into a Next.js 16 (App Router) + TypeScript + Recharts 3 intelligence workspace with zero Python backend required. Runs a 200-tree Random Forest virality model in pure TypeScript, generates Gemini 3.5 Flash Lite creator strategy reports, and resolves 33 global markets via edge geolocation.",
+      challenge:
+        "Running Scikit-learn models on a separate Python server added deployment latency and cold starts, while single-region views missed global trend shifts.",
+      solution:
+        "Exported the 200-tree RandomForestClassifier & StandardScaler to JSON for sub-millisecond TypeScript inference, added Recharts 3 analytics, Gemini 3.5 Flash Lite SSR reports with deterministic fallbacks, and 33-market edge geo-detection.",
+      impact: [
+        "13 GitHub Stars",
+        "Next.js 16 + Pure-TS ML",
+        "33 Global Markets",
+      ],
+      stack: ["Next.js 16", "TypeScript", "Tailwind CSS", "Recharts 3", "Gemini 3.5 Flash", "Random Forest (TS)"],
+      liveUrl: "https://yta-insightx-chintasankarraj.streamlit.app/",
+      repoUrl: "https://github.com/chintasankarraj/YouTube-InsightX",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
+          <rect x="30" y="30" width="420" height="220" rx="12" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.2"/>
+          <rect x="52" y="50" width="120" height="38" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="66" y="73" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="11">Velocity +4.2x</text>
+          <rect x="184" y="50" width="126" height="38" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="198" y="73" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="11">200-Tree TS ML</text>
+          <rect x="322" y="50" width="106" height="38" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="336" y="73" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="11">33 Markets</text>
+
+          <path d="M56 210 L114 196 L168 202 L222 152 L278 164 L334 118 L394 98 L424 84" stroke="var(--accent-2)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M56 210 L114 196 L168 202 L222 152 L278 164 L334 118 L394 98 L424 84 L424 226 L56 226 Z" fill="var(--accent-2)" opacity="0.12"/>
+          <circle cx="334" cy="118" r="5" fill="var(--accent)" stroke="var(--surface-elevated)" stroke-width="2.5"/>
+          <circle cx="424" cy="84" r="5" fill="var(--accent-2)" stroke="var(--surface-elevated)" stroke-width="2.5"/>
+        </svg>
+      `,
+    },
+    {
+      id: "shopwise-ai",
+      title: "ShopWise AI",
+      category: "Web & Full-Stack",
+      year: "2026",
+      stars: 0,
+      isFork: false,
+      tagline:
+        "Buying-decision intelligence for 6 Amazon electronics categories with NanoReview/Wiki spec enrichment, ChromaDB RAG & Gemini.",
+      summary:
+        "Paste any Amazon link (`amzn.in`/`amzn.to` or mobile share) across smartphones, laptops, tablets, TVs, headphones, and smartwatches to get a deterministic 0–100 hardware score (`BUY / CONSIDER / AVOID`), multi-source verified specs (HW Catalog, NanoReview, Wikipedia), ChromaDB RAG & offline review synthesis, INR price-tier analysis, and side-by-side comparison.",
+      challenge:
+        "Seller listings frequently include bogus placeholder specs (`0.1 GB` RAM, `Unknown` CPU) and noisy reviews across multiple electronics categories.",
+      solution:
+        "Built a Next.js 16 + FastAPI telemetry dashboard with `spec_enricher.py` filtering bogus placeholders and enriching missing specs from a local hardware catalog, live NanoReview tables, and Wikipedia API.",
+      impact: [
+        "6 product categories",
+        "NanoReview + Wiki enrichment",
+        "Live on Vercel",
+      ],
+      stack: ["Next.js 16", "TypeScript", "FastAPI", "Python", "Google Gemini", "ChromaDB"],
+      liveUrl: "https://shop-wise-ai-cyan.vercel.app",
+      repoUrl: "https://github.com/chintasankarraj/ShopWise-AI",
+      artwork: `
+        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
+          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
+          <rect x="34" y="34" width="194" height="212" rx="12" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.4"/>
+          <rect x="52" y="54" width="92" height="10" rx="5" fill="var(--accent)"/>
+          <rect x="52" y="76" width="154" height="8" rx="4" fill="currentColor" opacity="0.28"/>
+          <rect x="52" y="96" width="158" height="44" rx="8" fill="var(--surface-2)" stroke="var(--border-strong)"/>
+          <rect x="64" y="109" width="76" height="6" rx="3" fill="currentColor" opacity="0.8"/>
+          <rect x="64" y="122" width="120" height="6" rx="3" fill="var(--accent-2)" opacity="0.75"/>
+          <rect x="52" y="152" width="158" height="36" rx="8" fill="rgba(var(--accent-rgb), 0.14)" stroke="var(--accent)"/>
+          <text x="131" y="174" text-anchor="middle" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="11">BUY · Score 94/100</text>
+          <rect x="52" y="202" width="104" height="24" rx="12" fill="var(--accent)" opacity="0.9"/>
+
+          <rect x="248" y="34" width="198" height="212" rx="12" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
+          <rect x="266" y="54" width="110" height="10" rx="5" fill="var(--accent-2)"/>
+          <rect x="266" y="78" width="162" height="66" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+          <text x="280" y="103" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" opacity="0.85">NanoReview + RAG</text>
+          <rect x="280" y="114" width="130" height="6" rx="3" fill="currentColor" opacity="0.45"/>
+          <rect x="280" y="126" width="96" height="6" rx="3" fill="currentColor" opacity="0.3"/>
+          <rect x="266" y="158" width="162" height="12" rx="6" fill="var(--surface-2)"/>
+          <rect x="266" y="158" width="134" height="12" rx="6" fill="var(--accent-2)" opacity="0.8"/>
+          <rect x="266" y="182" width="162" height="12" rx="6" fill="var(--surface-2)"/>
+          <rect x="266" y="182" width="112" height="12" rx="6" fill="var(--accent)" opacity="0.8"/>
+          <rect x="266" y="206" width="162" height="12" rx="6" fill="var(--surface-2)"/>
+          <rect x="266" y="206" width="146" height="12" rx="6" fill="currentColor" opacity="0.55"/>
+        </svg>
+      `,
+    },
+    {
       id: "ux-autopsy",
       title: "UX Autopsy",
       category: "AI & Data",
       year: "2026",
-      stars: 1,
+      stars: 0,
       isFork: false,
       tagline:
-        "AI-powered UX testing agent driving real Chromium browsers to diagnose friction with screenshot evidence.",
+        "Production-hardened Playwright UX testing agent driving real Chromium browsers to diagnose friction with screenshot evidence.",
       summary:
-        "Built a FastAPI + React + Playwright platform where synthetic personas (Budget Shopper, Impatient User, Confused Beginner, Power User, Mobile User) attempt plain-English tasks in a real browser, producing deterministic UX scores and evidence-backed root-cause autopsies.",
+        "Built a TypeScript/React + FastAPI + Playwright platform where synthetic personas (Budget Shopper, Impatient User, Confused Beginner, Power User, Mobile User) attempt plain-English tasks in headless Chromium, producing deterministic UX scores, interactive UI timelines, and Docker/Railway deployment configs.",
       challenge:
         "Manual usability testing is slow and LLMs left unchecked hallucinate UX verdicts without hard evidence from real browser interactions.",
       solution:
-        "Restricted the agent to whitelisted element-ID actions in headless Chromium, captured step-by-step screenshots and native dialogs, computed deterministic UX scores, and separated observed facts from root-cause inferences.",
+        "Restricted the agent to whitelisted element-ID actions in headless Chromium, captured step-by-step screenshots and native dialogs, computed deterministic UX scores, and packaged with Docker + Railway/Render configs.",
       impact: [
         "Real Playwright Chromium",
         "Deterministic UX scoring",
-        "Gemini + Mock Demo mode",
+        "Docker + Railway ready",
       ],
-      stack: ["Python", "FastAPI", "React", "Playwright", "Google Gemini"],
+      stack: ["TypeScript", "React", "Python", "FastAPI", "Playwright", "Google Gemini", "Docker"],
       liveUrl: "",
       repoUrl: "https://github.com/chintasankarraj/ux-autopsy",
       artwork: `
@@ -212,53 +360,40 @@ window.PORTFOLIO_DATA = {
       `,
     },
     {
-      id: "shopwise-ai",
-      title: "ShopWise AI",
+      id: "skycast-weather-dashboard",
+      title: "SkyCast Weather Cockpit",
       category: "Web & Full-Stack",
       year: "2026",
-      stars: 0,
+      stars: 12,
       isFork: false,
       tagline:
-        "AI-assisted buying decision tool for Amazon smartphones & laptops with rule-based scoring, Gemini insights & ChromaDB RAG.",
+        "Atmospheric Bento weather cockpit (12★) with radar map, UV/moon metrics, inline 3-hour forecasts, Web Audio soundscapes & snow particles.",
       summary:
-        "Paste an Amazon smartphone or laptop URL to extract real specs and customer reviews, compute a deterministic 0–100 recommendation score (BUY / CONSIDER / AVOID), query grounded reviews via ChromaDB RAG, and inspect verified alternatives.",
+        "Upgraded into an atmospheric floating-glass Bento weather dashboard featuring an interactive radar map, UV & moon phase telemetry, inline 5-day 3-hour forecast breakdowns, Web Audio weather soundscapes, crystalline snow-zone particle effects, live tab title updates, AQI, and geolocation.",
       challenge:
-        "Online product pages hide trade-offs inside marketing copy and thousands of noisy reviews, making confident comparisons slow.",
+        "Combining radar, AQI, hourly 3-hour curves, 5-day outlooks, and ambient audio feedback into a fast zero-framework dashboard.",
       solution:
-        "Built a Next.js 16 + TypeScript + Tailwind v4 frontend powered by a FastAPI backend combining deterministic spec scoring, ChromaDB vector retrieval, and Google Gemini synthesis.",
+        "Built a modular Vanilla JS Bento cockpit integrating OpenWeather telemetry, Chart.js trend lines, Web Audio procedural weather soundscapes, and adaptive particle animations deployed on Vercel.",
       impact: [
-        "Next.js 16 + FastAPI",
-        "ChromaDB RAG + Gemini",
+        "12 GitHub Stars",
+        "Radar + Web Audio + UV/Moon",
         "Live on Vercel",
       ],
-      stack: ["Next.js", "TypeScript", "FastAPI", "Python", "Google Gemini", "ChromaDB"],
-      liveUrl: "https://shop-wise-ai-cyan.vercel.app",
-      repoUrl: "https://github.com/chintasankarraj/ShopWise-AI",
+      stack: ["JavaScript", "HTML5", "CSS3", "Web Audio API", "Chart.js", "OpenWeather API"],
+      liveUrl: "https://skycast-swart-six.vercel.app",
+      repoUrl: "https://github.com/chintasankarraj/SkyCast-Weather-Dashboard",
       artwork: `
         <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
           <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
-          <rect x="34" y="34" width="194" height="212" rx="12" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.4"/>
-          <rect x="52" y="54" width="92" height="10" rx="5" fill="var(--accent)"/>
-          <rect x="52" y="76" width="154" height="8" rx="4" fill="currentColor" opacity="0.28"/>
-          <rect x="52" y="96" width="158" height="44" rx="8" fill="var(--surface-2)" stroke="var(--border-strong)"/>
-          <rect x="64" y="109" width="76" height="6" rx="3" fill="currentColor" opacity="0.8"/>
-          <rect x="64" y="122" width="120" height="6" rx="3" fill="var(--accent-2)" opacity="0.75"/>
-          <rect x="52" y="152" width="158" height="36" rx="8" fill="rgba(var(--accent-rgb), 0.14)" stroke="var(--accent)"/>
-          <text x="131" y="174" text-anchor="middle" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="11">BUY · Score 94/100</text>
-          <rect x="52" y="202" width="104" height="24" rx="12" fill="var(--accent)" opacity="0.9"/>
-
-          <rect x="248" y="34" width="198" height="212" rx="12" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
-          <rect x="266" y="54" width="110" height="10" rx="5" fill="var(--accent-2)"/>
-          <rect x="266" y="78" width="162" height="66" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
-          <text x="280" y="103" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" opacity="0.85">Gemini + ChromaDB RAG</text>
-          <rect x="280" y="114" width="130" height="6" rx="3" fill="currentColor" opacity="0.45"/>
-          <rect x="280" y="126" width="96" height="6" rx="3" fill="currentColor" opacity="0.3"/>
-          <rect x="266" y="158" width="162" height="12" rx="6" fill="var(--surface-2)"/>
-          <rect x="266" y="158" width="134" height="12" rx="6" fill="var(--accent-2)" opacity="0.8"/>
-          <rect x="266" y="182" width="162" height="12" rx="6" fill="var(--surface-2)"/>
-          <rect x="266" y="182" width="112" height="12" rx="6" fill="var(--accent)" opacity="0.8"/>
-          <rect x="266" y="206" width="162" height="12" rx="6" fill="var(--surface-2)"/>
-          <rect x="266" y="206" width="146" height="12" rx="6" fill="currentColor" opacity="0.55"/>
+          <circle cx="146" cy="112" r="44" fill="var(--accent)" opacity="0.24"/>
+          <circle cx="146" cy="112" r="24" fill="var(--accent)"/>
+          <rect x="92" y="122" width="132" height="46" rx="23" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.4"/>
+          <text x="275" y="110" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="40">29°C</text>
+          <text x="275" y="136" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="11">Radar · UV · Moon · AQI</text>
+          <text x="275" y="156" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">Web Audio Soundscape ♪</text>
+          <path d="M52 224 C120 198, 178 232, 244 202 C310 172, 368 210, 428 186" stroke="var(--accent-2)" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="244" cy="202" r="4.5" fill="var(--accent)"/>
+          <circle cx="428" cy="186" r="4.5" fill="var(--accent-2)"/>
         </svg>
       `,
     },
@@ -358,47 +493,6 @@ window.PORTFOLIO_DATA = {
       `,
     },
     {
-      id: "youtube-insightx",
-      title: "YouTube InsightX",
-      category: "AI & Data",
-      year: "2026",
-      stars: 13,
-      isFork: false,
-      tagline:
-        "Real-time YouTube trending analytics & ML growth prediction dashboard (13★) powered by Scikit-learn & Streamlit.",
-      summary:
-        "Fetches live regional trending videos via YouTube Data API v3, computes engagement, view-velocity, and trending-score features in Pandas & NumPy, and predicts video growth potential using a trained Random Forest model with interactive Plotly visualizations.",
-      challenge:
-        "Snapshot view counts hide momentum — creators and analysts need velocity signals to spot breakout videos early.",
-      solution:
-        "Engineered time-normalized velocity features, trained a Scikit-learn Random Forest regressor/classifier with persisted scalers, and deployed an interactive Streamlit + Plotly cockpit.",
-      impact: [
-        "13 GitHub Stars",
-        "Scikit-learn ML model",
-        "Live Streamlit app",
-      ],
-      stack: ["Python", "Streamlit", "Scikit-learn", "Plotly", "Pandas", "YouTube API v3"],
-      liveUrl: "https://yta-insightx-chintasankarraj.streamlit.app/",
-      repoUrl: "https://github.com/chintasankarraj/YouTube-InsightX",
-      artwork: `
-        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
-          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
-          <rect x="30" y="30" width="420" height="220" rx="12" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.2"/>
-          <rect x="52" y="50" width="120" height="38" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
-          <text x="66" y="73" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="11">Velocity +4.2x</text>
-          <rect x="184" y="50" width="126" height="38" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
-          <text x="198" y="73" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="11">Trend Score 89</text>
-          <rect x="322" y="50" width="106" height="38" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
-          <text x="336" y="73" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="11">RF Forecast</text>
-
-          <path d="M56 210 L114 196 L168 202 L222 152 L278 164 L334 118 L394 98 L424 84" stroke="var(--accent-2)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M56 210 L114 196 L168 202 L222 152 L278 164 L334 118 L394 98 L424 84 L424 226 L56 226 Z" fill="var(--accent-2)" opacity="0.12"/>
-          <circle cx="334" cy="118" r="5" fill="var(--accent)" stroke="var(--surface-elevated)" stroke-width="2.5"/>
-          <circle cx="424" cy="84" r="5" fill="var(--accent-2)" stroke="var(--surface-elevated)" stroke-width="2.5"/>
-        </svg>
-      `,
-    },
-    {
       id: "movie-ticket-bot",
       title: "Movie Ticket Bot",
       category: "Security & Automation",
@@ -437,43 +531,6 @@ window.PORTFOLIO_DATA = {
           <text x="204" y="184" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">Cloud Sync</text>
           <rect x="302" y="158" width="102" height="44" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
           <text x="316" y="184" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10">Pytest OK</text>
-        </svg>
-      `,
-    },
-    {
-      id: "skycast-weather-dashboard",
-      title: "SkyCast Weather Dashboard",
-      category: "Web & Full-Stack",
-      year: "2025",
-      stars: 12,
-      isFork: false,
-      tagline:
-        "Modern weather dashboard (12★) with real-time OpenWeather data, AQI, 5-day forecasts, Chart.js trends & geolocation.",
-      summary:
-        "A responsive vanilla JavaScript weather cockpit delivering live meteorological conditions, Air Quality Index (AQI), hourly and 5-day outlooks, interactive Chart.js temperature graphs, animated weather states, and browser geolocation.",
-      challenge:
-        "Combining AQI, hourly curves, and 5-day forecasts into a fast, zero-framework interface across mobile and desktop viewports.",
-      solution:
-        "Designed modular JavaScript API polling with OpenWeather, dynamic Chart.js trend lines, and CSS animations deployed on Vercel.",
-      impact: [
-        "12 GitHub Stars",
-        "Real-time AQI + 5-day",
-        "Live on Vercel",
-      ],
-      stack: ["JavaScript", "HTML5", "CSS3", "Chart.js", "OpenWeather API"],
-      liveUrl: "https://skycast-swart-six.vercel.app",
-      repoUrl: "https://github.com/chintasankarraj/SkyCast-Weather-Dashboard",
-      artwork: `
-        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
-          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
-          <circle cx="146" cy="112" r="44" fill="var(--accent)" opacity="0.24"/>
-          <circle cx="146" cy="112" r="24" fill="var(--accent)"/>
-          <rect x="92" y="122" width="132" height="46" rx="23" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.4"/>
-          <text x="275" y="114" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="42">29°C</text>
-          <text x="275" y="140" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="12">AQI 34 · Good · Live</text>
-          <path d="M52 224 C120 198, 178 232, 244 202 C310 172, 368 210, 428 186" stroke="var(--accent-2)" stroke-width="2.6" stroke-linecap="round"/>
-          <circle cx="244" cy="202" r="4.5" fill="var(--accent)"/>
-          <circle cx="428" cy="186" r="4.5" fill="var(--accent-2)"/>
         </svg>
       `,
     },
