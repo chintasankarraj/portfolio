@@ -20,7 +20,7 @@ window.PORTFOLIO_DATA = {
     metrics: [
       { value: "9.03", label: "B.Tech CGPA" },
       { value: "9", label: "GitHub Projects" },
-      { value: "8", label: "Live Deployments" },
+      { value: "7", label: "Live Deployments" },
       { value: "9", label: "Certifications" },
     ],
   },
@@ -44,7 +44,7 @@ window.PORTFOLIO_DATA = {
         "PostgreSQL (Neon/Supabase) & SQLite dual-database persistence",
         "Vitest, Pytest & unittest suites across pipelines and endpoints",
       ],
-      metric: "8 Live Apps",
+      metric: "7 Live Apps",
     },
     ml: {
       badge: "ML, Audio & Bots",
@@ -500,20 +500,20 @@ window.PORTFOLIO_DATA = {
       stars: 0,
       isFork: false,
       tagline:
-        "Automated Playwright showtime monitor with cloud state persistence, resilience tests & a React/Recharts dashboard.",
+        "Automated Playwright 12 AM premiere showtime monitor with Telegram Bot alerts, GitHub Actions state sync & 4 test suites.",
       summary:
-        "Continuously monitors theatre booking pages for newly opened midnight/premiere showtimes, deduplicates seen shows in cloud JSON state, triggers instant alerts, and surfaces monitoring telemetry in a React + TypeScript + Recharts frontend.",
+        "Headless Python + Playwright automation monitor that scans theatre booking pages for newly opened midnight/premiere showtimes, parses show data with structured rules, deduplicates seen shows in Git-committed cloud JSON state via GitHub Actions, and dispatches instant Telegram Bot alerts.",
       challenge:
-        "High-demand movie premiere bookings sell out within minutes and dynamic booking DOMs break brittle HTML scrapers.",
+        "High-demand premiere bookings open unpredictably and dynamic booking DOMs break simple HTTP scrapers or trigger duplicate alert spam.",
       solution:
-        "Built a Playwright-based monitor and structured showtime parser backed by automated resilience, persistence, and security test suites plus a live Vercel dashboard.",
+        "Built a Playwright browser monitor (`monitor.py` / `monitor_cloud.py`) and structured `showtime_parser.py` backed by GitHub Actions state persistence and 4 test suites covering parsing, resilience, persistence, and security.",
       impact: [
         "Playwright automation",
-        "4 test suites included",
-        "React + Recharts UI",
+        "Telegram Bot alerts",
+        "4 Python test suites",
       ],
-      stack: ["Python", "Playwright", "TypeScript", "React", "Recharts", "Vite"],
-      liveUrl: "https://movie-ticket-bot-six.vercel.app",
+      stack: ["Python", "Playwright", "GitHub Actions", "Telegram API", "Requests"],
+      liveUrl: "",
       repoUrl: "https://github.com/chintasankarraj/movie-ticket-bot",
       artwork: `
         <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
@@ -526,11 +526,11 @@ window.PORTFOLIO_DATA = {
           <text x="100" y="152" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16">00:15</text>
           <text x="190" y="92" fill="var(--accent-2)" font-family="JetBrains Mono, monospace" font-size="10">STATUS: NEW SHOW DETECTED</text>
           <rect x="190" y="108" width="214" height="34" rx="8" fill="var(--surface-2)" stroke="var(--accent-2)"/>
-          <text x="206" y="129" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="11">Alert Dispatched · 0.4s</text>
+          <text x="206" y="129" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="11">Telegram Alert Sent</text>
           <rect x="190" y="158" width="102" height="44" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
           <text x="204" y="184" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">Cloud Sync</text>
           <rect x="302" y="158" width="102" height="44" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
-          <text x="316" y="184" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10">Pytest OK</text>
+          <text x="316" y="184" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10">4 Tests OK</text>
         </svg>
       `,
     },
