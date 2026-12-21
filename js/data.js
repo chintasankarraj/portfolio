@@ -20,7 +20,7 @@ window.PORTFOLIO_DATA = {
     metrics: [
       { value: "9.03", label: "B.Tech CGPA" },
       { value: "9", label: "GitHub Projects" },
-      { value: "6", label: "Live Deployments" },
+      { value: "8", label: "Live Deployments" },
       { value: "9", label: "Certifications" },
     ],
   },
@@ -44,7 +44,7 @@ window.PORTFOLIO_DATA = {
         "PostgreSQL (Neon/Supabase) & SQLite dual-database persistence",
         "Vitest, Pytest & unittest suites across pipelines and endpoints",
       ],
-      metric: "6 Live Apps",
+      metric: "8 Live Apps",
     },
     ml: {
       badge: "ML, Audio & Bots",
@@ -126,7 +126,7 @@ window.PORTFOLIO_DATA = {
         "PostgreSQL + SQLite + pypdf",
       ],
       stack: ["Python", "FastAPI", "PostgreSQL", "SQLite", "Gemini 3.5 Flash", "BM25F / RAG", "pypdf"],
-      liveUrl: "",
+      liveUrl: "https://finmatch-ai-m0vy.onrender.com/",
       repoUrl: "https://github.com/chintasankarraj/finmatch-ai",
       artwork: `
         <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
@@ -240,7 +240,7 @@ window.PORTFOLIO_DATA = {
         "33 Global Markets",
       ],
       stack: ["Next.js 16", "TypeScript", "Tailwind CSS", "Recharts 3", "Gemini 3.5 Flash", "Random Forest (TS)"],
-      liveUrl: "https://yta-insightx-chintasankarraj.streamlit.app/",
+      liveUrl: "https://youtubeinsightx.vercel.app/",
       repoUrl: "https://github.com/chintasankarraj/YouTube-InsightX",
       artwork: `
         <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
@@ -332,7 +332,7 @@ window.PORTFOLIO_DATA = {
         "Docker + Railway ready",
       ],
       stack: ["TypeScript", "React", "Python", "FastAPI", "Playwright", "Google Gemini", "Docker"],
-      liveUrl: "",
+      liveUrl: "https://ux-autopsy-production-e248bea5.up.railway.app/",
       repoUrl: "https://github.com/chintasankarraj/ux-autopsy",
       artwork: `
         <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
