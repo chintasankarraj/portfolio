@@ -11,7 +11,7 @@ window.PORTFOLIO_DATA = {
     email: "chintasankarraj@gmail.com",
     phone: "+91 8143469015",
     location: "Hyderabad, Telangana",
-    status: "B.Tech CSE '27 · 11 Shipped Projects · Open to Collaborations",
+    status: "B.Tech CSE '27 · 9 Shipped Projects · Open to Collaborations",
     locationTimezone: "Asia/Kolkata",
     locationLabel: "Hyderabad, IN",
     bio: "I’m Chinta Phani Sankara Srinivasa Raju, a Computer Science undergraduate (9.03 CGPA) building real-time AI wealth & RAG platforms, zero-trust AI privacy tools, automated browser agents, and full-stack Next.js / FastAPI web apps.",
@@ -19,8 +19,8 @@ window.PORTFOLIO_DATA = {
       "Pursuing my B.Tech in Computer Science and Engineering at GRIET, Hyderabad (2023–2027), I build practical, production-deployed software spanning TypeScript/Next.js interfaces, Python/FastAPI services, PostgreSQL/ChromaDB data pipelines, Playwright automation, and ML/RAG workflows — backed by strong fundamentals in DSA, OOP, DBMS, and software engineering.",
     metrics: [
       { value: "9.03", label: "B.Tech CGPA" },
-      { value: "11", label: "GitHub Projects" },
-      { value: "8", label: "Live Deployments" },
+      { value: "9", label: "GitHub Projects" },
+      { value: "6", label: "Live Deployments" },
       { value: "9", label: "Certifications" },
     ],
   },
@@ -40,11 +40,11 @@ window.PORTFOLIO_DATA = {
       badge: "Full-Stack & APIs",
       headline: "Next.js 16, TypeScript, FastAPI & PostgreSQL / SQLite.",
       bullets: [
-        "Next.js 16 & React 19 UIs paired with FastAPI, Express & Docker",
+        "Next.js 16 & React 19 UIs paired with FastAPI, Node.js & Docker",
         "PostgreSQL (Neon/Supabase) & SQLite dual-database persistence",
         "Vitest, Pytest & unittest suites across pipelines and endpoints",
       ],
-      metric: "8 Live Apps",
+      metric: "6 Live Apps",
     },
     ml: {
       badge: "ML, Audio & Bots",
@@ -54,7 +54,7 @@ window.PORTFOLIO_DATA = {
         "SkyCast & TabZen: Web Audio soundscapes + Canvas 2D radar/visuals",
         "UX Autopsy & Ticket Bot: Playwright Chromium agents & parsers",
       ],
-      metric: "46+ GH Stars",
+      metric: "25+ GH Stars",
     },
   },
 
@@ -76,7 +76,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       category: "Backend & Data",
-      items: ["FastAPI", "Node.js", "Express", "PostgreSQL", "MongoDB", "SQLite", "Docker"],
+      items: ["FastAPI", "Node.js", "REST APIs", "PostgreSQL", "MongoDB", "SQLite", "Docker"],
     },
     {
       category: "AI, ML & RAG",
@@ -531,86 +531,6 @@ window.PORTFOLIO_DATA = {
           <text x="204" y="184" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">Cloud Sync</text>
           <rect x="302" y="158" width="102" height="44" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
           <text x="316" y="184" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10">Pytest OK</text>
-        </svg>
-      `,
-    },
-    {
-      id: "bot-trip",
-      title: "BOT-TRIP",
-      category: "Web & Full-Stack",
-      year: "2026",
-      stars: 8,
-      isFork: true,
-      tagline:
-        "Invite-only trip memory vault (8★) built with React, Express, MongoDB & private Google Drive media streaming.",
-      summary:
-        "A private travel memory archive supporting invite-code registration, JWT auth, original-quality photo/video uploads to Google Drive, range-aware video streaming, automatic thumbnail generation, masonry galleries, and social likes/comments.",
-      challenge:
-        "Sharing original-resolution travel videos and photos privately among friends without hitting expensive cloud storage limits.",
-      solution:
-        "Integrated Google Drive API folder automation behind Express JWT middleware with short-lived media tokens, range-aware video streaming, and a responsive React masonry UI.",
-      impact: [
-        "8 GitHub Stars",
-        "Range-aware video stream",
-        "Live on Vercel",
-      ],
-      stack: ["React", "Node.js", "Express", "MongoDB", "Google Drive API", "JWT"],
-      liveUrl: "https://bot-trip-frontend.vercel.app/",
-      repoUrl: "https://github.com/chintasankarraj/BOT-TRIP",
-      artwork: `
-        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
-          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
-          <rect x="36" y="34" width="124" height="104" rx="10" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.3"/>
-          <rect x="36" y="150" width="124" height="96" rx="10" fill="var(--surface-elevated)" stroke="var(--border-strong)"/>
-          <rect x="176" y="34" width="132" height="132" rx="10" fill="var(--surface-elevated)" stroke="var(--accent-2)" stroke-width="1.3"/>
-          <circle cx="242" cy="100" r="20" fill="rgba(110, 231, 249, 0.16)" stroke="var(--accent-2)"/>
-          <polygon points="237,92 237,108 251,100" fill="var(--accent-2)"/>
-          <rect x="176" y="178" width="132" height="68" rx="10" fill="var(--surface-elevated)" stroke="var(--border-strong)"/>
-          <rect x="324" y="34" width="120" height="212" rx="10" fill="var(--surface-elevated)" stroke="var(--border-strong)"/>
-          <text x="342" y="64" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="10">TRIP VAULT</text>
-          <rect x="342" y="80" width="84" height="8" rx="4" fill="currentColor" opacity="0.65"/>
-          <rect x="342" y="98" width="64" height="8" rx="4" fill="currentColor" opacity="0.35"/>
-          <rect x="342" y="196" width="84" height="26" rx="13" fill="var(--accent)" opacity="0.85"/>
-        </svg>
-      `,
-    },
-    {
-      id: "rtrp-project",
-      title: "RTRP Price Comparison",
-      category: "Web & Full-Stack",
-      year: "2025",
-      stars: 13,
-      isFork: true,
-      tagline:
-        "E-commerce price comparison web application (13★) built as part of the Real-Time Research Project.",
-      summary:
-        "A collaborative full-stack price comparison storefront deployed on Vercel allowing users to browse products and compare e-commerce pricing across listings.",
-      challenge:
-        "Helping shoppers quickly compare identical electronics and consumer listings without jumping across multiple tabs.",
-      solution:
-        "Built a Node.js-backed e-commerce comparison interface with unified product cards and live deployment on Vercel.",
-      impact: [
-        "13 GitHub Stars",
-        "Live on Vercel",
-        "Team RTRP Build",
-      ],
-      stack: ["JavaScript", "Node.js", "HTML5", "CSS3", "Vercel"],
-      liveUrl: "https://rtrp-project.vercel.app",
-      repoUrl: "https://github.com/chintasankarraj/RTRP-project",
-      artwork: `
-        <svg viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-svg">
-          <rect width="480" height="280" rx="14" fill="var(--surface-2)"/>
-          <rect x="44" y="48" width="182" height="184" rx="12" fill="var(--surface-elevated)" stroke="var(--border-strong)" stroke-width="1.3"/>
-          <text x="64" y="80" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="11" opacity="0.7">STORE A</text>
-          <text x="64" y="122" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="26">$429</text>
-          <rect x="64" y="148" width="140" height="8" rx="4" fill="currentColor" opacity="0.25"/>
-          <rect x="64" y="166" width="110" height="8" rx="4" fill="currentColor" opacity="0.18"/>
-
-          <rect x="254" y="48" width="182" height="184" rx="12" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.6"/>
-          <text x="274" y="80" fill="var(--accent)" font-family="JetBrains Mono, monospace" font-size="11">BEST MATCH</text>
-          <text x="274" y="122" fill="var(--accent)" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="26">$389</text>
-          <rect x="274" y="148" width="140" height="8" rx="4" fill="var(--accent-2)" opacity="0.55"/>
-          <rect x="274" y="184" width="112" height="26" rx="13" fill="var(--accent)"/>
         </svg>
       `,
     },
